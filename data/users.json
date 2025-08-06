@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1742964617878",
+    "email": "99220040901@klu.ac.in",
+    "password": "$2b$10$YXQtO/n02wSaHpGDSNuAGuqlmTinov1Zjvqbf3DlHF9.Tu.g9gJxi",
+    "createdAt": "2025-03-26T04:50:17.878Z"
+  },
+  {
+    "id": "1743494688507",
+    "name": "sandy",
+    "email": "99220040744@klu.ac.in",
+    "password": "$2b$10$UNFC64QBz7QbAdEYKjYWUuSq4XQvPrkXwd9PCyjciF/R.BZzm3DkG",
+    "createdAt": "2025-04-01T08:04:48.507Z"
+  },
+  {
+    "id": "1743495851103",
+    "name": "sandeep",
+    "email": "99220040900@klu.ac.in",
+    "password": "$2b$10$oeQglYEWQdVQidMKiN0eSOITadyPUqPD.OWL7U7s2PXLNkN5D2cCy",
+    "createdAt": "2025-04-01T08:24:11.103Z"
+  },
+  {
+    "id": "1743612262250",
+    "name": "KOTARI SANDEEP",
+    "email": "sandeepkotari198@gmail.com",
+    "password": "$2b$10$j6BoClIbRS19oucMZ7KXjem4yWlrk3yrcHg3s.j8ccXbjz1rZml6m",
+    "createdAt": "2025-04-02T16:44:22.250Z"
+  },
+  {
+    "id": "1743612502664",
+    "name": "KOTARI SANDEEP",
+    "email": "sandeepkotari19@gmail.com",
+    "password": "$2b$10$sqPvzWXCXigGL9rlRJEHfe1N21gPGBRQu1Iau4nV9rOXTfbq4LmpW",
+    "createdAt": "2025-04-02T16:48:22.664Z"
+  },
+  {
+    "id": "1744104368881",
+    "name": "SUDEEP",
+    "email": "sudeepkopparaju123@gmail.com",
+    "password": "$2b$10$AG3gf/6zmWVixRr5q29R7ONEWPUtjEiFwMtYj7ddVn4t.duz7kW1i",
+    "createdAt": "2025-04-08T09:26:08.881Z"
+  },
+  {
+    "id": "1745382607595",
+    "name": "sandeep",
+    "email": "9922004954@klu.ac.in",
+    "password": "$2b$10$gJqjQTGqyNvymmtabbPdBeOCYCi9nGt7ISLl4pr7ooTH37VUnqMmW",
+    "createdAt": "2025-04-23T04:30:07.595Z"
+  }
+]
